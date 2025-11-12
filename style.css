@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Ajustei para começar de cima */
+  padding: 20px;
+  overflow-y: auto; /* Permite rolagem vertical */
+}
+
+.container {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-width: 600px; /* Aumentei o tamanho máximo */
+  width: 100%;
+  padding: 30px; /* Adicionei padding interno */
+  overflow: hidden;
+}
+
+.cabecalho {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.foto-perfil {
+  width: 150px; /* Aumentei o tamanho da foto */
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+#nome-principal {
+  font-size: 2em; /* Aumentei o tamanho do nome */
+  margin-bottom: 10px;
+  color: #ecf0f1;
+}
+
+.profissao {
+  font-size: 1.3em; /* Aumentei a fonte da profissão */
+  opacity: 0.9;
+  color: #bdc3c7;
+}
+
+.conteudo-principal {
+  padding: 25px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.titulo-secao {
+  color: #2c3e50;
+  font-size: 1.5em; /* Aumentei o tamanh*
